@@ -271,7 +271,7 @@ progress.bar::-webkit-progress-value{border-radius:99px;background:var(--a-acc)}
 .guide .act{min-height:50px;border-radius:99px;font-size:16px;box-shadow:none}
 .guide .act.plain{background:var(--a-f3);color:var(--a-t1)}
 .guide .act:disabled{background:var(--a-f3);color:var(--a-t3)}
-.guide :is(.goals button,blockquote){border:0;border-radius:12px;background:var(--a-elc);color:var(--a-t1)}
+.guide :is(.goals button,blockquote){border:0;border-radius:12px;background:var(--a-f3);color:var(--a-t1)}
 .op-pill,:is(.op-done,.op-action-btn,.op-merge-btn,.op-preset,.op-follower-btn){min-height:32px;border:0;border-radius:9px;background:var(--a-f3);color:var(--a-t1)}
 .op-pill{min-height:28px}
 .op-pill:hover{border:0;background:var(--a-f1)}
@@ -343,4 +343,5 @@ dialog.ask{border-radius:18px;text-align:center}
   .preferences-head > :is(span,.ic,b){display:none}
   .overlay .preferences-head .ib{width:28px;height:28px;border-radius:50%;background:var(--a-f3);color:var(--a-t1)}
   .app .overlay .view{grid-area:1/2/-1;padding-top:0}
+  .app .overlay .people-strip{margin-top:12px;padding-right:44px}
 }

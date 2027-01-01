@@ -256,7 +256,7 @@ html:not(#m#m){--a-ease:cubic-bezier(.25,.46,.45,.94);--a-tile:var(--a-card);--a
 :not(#m#m) .guide .act{min-height:50px;border-radius:99px;font-size:16px;box-shadow:none}
 :not(#m#m) .guide .act.plain{background:var(--a-f3);color:var(--a-t1)}
 :not(#m#m) .guide .act:disabled{background:var(--a-f3);color:var(--a-t3)}
-:not(#m#m) .guide :is(.goals button,blockquote){border:0;border-radius:12px;background:var(--a-elc);color:var(--a-t1)}
+:not(#m#m) .guide :is(.goals button,blockquote){border:0;border-radius:12px;background:var(--a-f3);color:var(--a-t1)}
 :not(#m#m) .op-pill,:not(#m#m) :is(.op-done,.op-action-btn,.op-merge-btn,.op-preset,.op-follower-btn){min-height:32px;border:0;border-radius:9px;background:var(--a-f3);color:var(--a-t1)}
 :not(#m#m) .op-pill{min-height:28px}
 :not(#m#m) .op-pill:hover{border:0;background:var(--a-f1)}
@@ -314,7 +314,8 @@ html:not(#m#m){--a-ease:cubic-bezier(.25,.46,.45,.94);--a-tile:var(--a-card);--a
 @media (min-width:861px){:not(#m#m) .overlay .preferences-head{grid-area:1/2;z-index:3;justify-self:end;height:46px;padding:0 9px}
 :not(#m#m) .preferences-head > :is(span,.ic,b){display:none}
 :not(#m#m) .overlay .preferences-head .ib{width:28px;height:28px;border-radius:50%;background:var(--a-f3);color:var(--a-t1)}
-:not(#m#m) .app .overlay .view{grid-area:1/2/-1;padding-top:0}}
+:not(#m#m) .app .overlay .view{grid-area:1/2/-1;padding-top:0}
+:not(#m#m) .app .overlay .people-strip{margin-top:12px;padding-right:44px}}
 :not(#m#m) .settings-frame.overlay{border:0;border-radius:15px;background:var(--a-base);box-shadow:var(--a-sh2);--a-tile:var(--a-card);--radius:12px}
 :not(#m#m) .overlay .preferences{margin:0;padding:0 6px 10px;border:0;border-radius:15px 0 0 15px;background:var(--a-side);box-shadow:inset -1px 0 var(--a-sideb)}
 :not(#m#m) .preferences-head{border:0;font-size:14px}
@@ -339,8 +340,10 @@ html:not(#m#m){--a-ease:cubic-bezier(.25,.46,.45,.94);--a-tile:var(--a-card);--a
 :not(#m#m) #view.settings-list .sec-h p{color:var(--a-t2);font-size:12px;line-height:17px}
 :not(#m#m) #view.settings-list .sec{gap:8px}
 :not(#m#m) #view.settings-list .sec > .sec-b:not(:has(.sec)){display:flex;gap:0;padding:0;border:0;border-radius:12px;background:var(--a-tile);box-shadow:var(--a-csh)}
-:not(#m#m) #view.settings-list .sec > .sec-b:not(:has(.sec)) > :not(.hidden,[hidden],dialog,.err:empty,ul),:not(#m#m) .sec-b > ul > li{min-height:54px;margin:0;padding:10px 14px;border:0;border-radius:0;background:none;align-content:center}
-:not(#m#m) #view.settings-list .sec > .sec-b:not(:has(.sec)) > :nth-child(n+2 of :not(.hidden,[hidden],dialog,.err:empty)),:not(#m#m) .sec-b > ul > li + li{background:linear-gradient(var(--a-sep) 0 0) 0 0/100% 1px no-repeat}
+:not(#m#m) #view.settings-list .sec > .sec-b:not(:has(.sec)) > :not(.hidden,[hidden],dialog,.err:empty,audio,ul,.btn),:not(#m#m) .sec-b > ul > li{min-height:54px;margin:0;padding:10px 14px;border:0;border-radius:0;background:none;align-content:center}
+:not(#m#m) #view.settings-list .sec > .sec-b:not(:has(.sec)) > ol:not(.err:empty){padding-left:34px}
+:not(#m#m) #view.settings-list .sec > .sec-b > .btn{justify-self:start;margin:10px 14px}
+:not(#m#m) #view.settings-list .sec > .sec-b:not(:has(.sec)) > :nth-child(n+2 of :not(.hidden,[hidden],dialog,.err:empty,audio,.btn)),:not(#m#m) .sec-b > ul > li + li{background:linear-gradient(var(--a-sep) 0 0) 0 0/100% 1px no-repeat}
 :not(#m#m) #view.settings-list .sec-b > ul{display:grid;gap:0;margin:0;padding:0}
 :not(#m#m) #view.settings-list .sec-b > :is(.note,.muted,.err,p,a.btn){min-height:44px;color:var(--a-t2);font-size:12px;line-height:16px}
 :not(#m#m) #view.settings-list .sec-b > a.btn{justify-content:flex-start;color:var(--a-acct);font-size:14px;transform:none}
@@ -421,7 +424,7 @@ html:not(#m#m){--a-ease:cubic-bezier(.25,.46,.45,.94);--a-tile:var(--a-card);--a
 :not(#m#m) .preferences .pref-search{height:40px;padding:0 12px}
 :not(#m#m) .preferences input[type=search]{font-size:16px}
 :not(#m#m) #view.settings-list .sec > .sec-b:not(:has(.sec)),:not(#m#m) #view [class*=_catalog_] [class*=_list_],:not(#m#m) #view.settings-list .card:not(dialog *){border-radius:12px}
-:not(#m#m) #view.settings-list .sec > .sec-b:not(:has(.sec)) > :not(.hidden,[hidden],dialog,.err:empty,ul),:not(#m#m) .sec-b > ul > li{min-height:52px;padding:10px 12px}
+:not(#m#m) #view.settings-list .sec > .sec-b:not(:has(.sec)) > :not(.hidden,[hidden],dialog,.err:empty,audio,ul,.btn),:not(#m#m) .sec-b > ul > li{min-height:52px;padding:10px 12px}
 :not(#m#m) #view.settings-list .sec-h{padding-inline:0}
 :not(#m#m) #view.settings-list :is(.sec-h h2,.cn-gh h2,.pref-title){font-size:15px;line-height:20px}
 :not(#m#m) #view.settings-list .sec-h p{font-size:13px;line-height:18px}
@@ -444,6 +447,7 @@ html:not(#m#m){--a-ease:cubic-bezier(.25,.46,.45,.94);--a-tile:var(--a-card);--a
 :not(#m#m) #view.settings-list .cat-sources{border-radius:9px}}
 @media (max-width:365px){:not(#m#m) .app .view h1{font-size:24px;line-height:30px}
 :not(#m#m) .device-status{padding:0 10px;gap:6px;font-size:12px}}
+:not(#m#m) #view :is([class*=_head_]:has(> [class*=_guess_]),[class*=_metaRow_]){height:auto;flex-wrap:wrap;overflow:visible}
 :not(#m#m) .jelly{--t:4px;height:32px;overflow:visible}
 :not(#m#m) .jelly .j-track{top:calc(50% - var(--t)/2);height:var(--t);border-radius:99px;background:var(--a-f1);overflow:hidden;transition:height .2s var(--a-ease),top .2s var(--a-ease)}
 :not(#m#m) .jelly .j-fill{border-radius:0;background:var(--a-acc);opacity:1}

@@ -24,8 +24,10 @@
 #view.settings-list .sec-h p{color:var(--a-t2);font-size:12px;line-height:17px}
 #view.settings-list .sec{gap:8px}
 #view.settings-list .sec > .sec-b:not(:has(.sec)){display:flex;gap:0;padding:0;border:0;border-radius:12px;background:var(--a-tile);box-shadow:var(--a-csh)}
-#view.settings-list .sec > .sec-b:not(:has(.sec)) > :not(.hidden,[hidden],dialog,.err:empty,ul),.sec-b > ul > li{min-height:54px;margin:0;padding:10px 14px;border:0;border-radius:0;background:none;align-content:center}
-#view.settings-list .sec > .sec-b:not(:has(.sec)) > :nth-child(n+2 of :not(.hidden,[hidden],dialog,.err:empty)),.sec-b > ul > li + li{background:linear-gradient(var(--a-sep) 0 0) 0 0/100% 1px no-repeat}
+#view.settings-list .sec > .sec-b:not(:has(.sec)) > :not(.hidden,[hidden],dialog,.err:empty,audio,ul,.btn),.sec-b > ul > li{min-height:54px;margin:0;padding:10px 14px;border:0;border-radius:0;background:none;align-content:center}
+#view.settings-list .sec > .sec-b:not(:has(.sec)) > ol:not(.err:empty){padding-left:34px}
+#view.settings-list .sec > .sec-b > .btn{justify-self:start;margin:10px 14px}
+#view.settings-list .sec > .sec-b:not(:has(.sec)) > :nth-child(n+2 of :not(.hidden,[hidden],dialog,.err:empty,audio,.btn)),.sec-b > ul > li + li{background:linear-gradient(var(--a-sep) 0 0) 0 0/100% 1px no-repeat}
 #view.settings-list .sec-b > ul{display:grid;gap:0;margin:0;padding:0}
 #view.settings-list .sec-b > :is(.note,.muted,.err,p,a.btn){min-height:44px;color:var(--a-t2);font-size:12px;line-height:16px}
 #view.settings-list .sec-b > a.btn{justify-content:flex-start;color:var(--a-acct);font-size:14px;transform:none}
@@ -115,7 +117,7 @@ p.note.bad{margin-bottom:12px}
   .preferences .pref-search{height:40px;padding:0 12px}
   .preferences input[type=search]{font-size:16px}
   #view.settings-list .sec > .sec-b:not(:has(.sec)),#view [class*="_catalog_"] [class*="_list_"],#view.settings-list .card:not(dialog *){border-radius:12px}
-  #view.settings-list .sec > .sec-b:not(:has(.sec)) > :not(.hidden,[hidden],dialog,.err:empty,ul),.sec-b > ul > li{min-height:52px;padding:10px 12px}
+  #view.settings-list .sec > .sec-b:not(:has(.sec)) > :not(.hidden,[hidden],dialog,.err:empty,audio,ul,.btn),.sec-b > ul > li{min-height:52px;padding:10px 12px}
   #view.settings-list .sec-h{padding-inline:0}
   #view.settings-list :is(.sec-h h2,.cn-gh h2,.pref-title){font-size:15px;line-height:20px}
   #view.settings-list .sec-h p{font-size:13px;line-height:18px}
@@ -149,3 +151,5 @@ p.note.bad{margin-bottom:12px}
   .app .view h1{font-size:24px;line-height:30px}
   .device-status{padding:0 10px;gap:6px;font-size:12px}
 }
+/* Метки проверки записей: на телефоне переносятся, а не обрезаются. */
+#view :is([class*="_head_"]:has(> [class*="_guess_"]),[class*="_metaRow_"]){height:auto;flex-wrap:wrap;overflow:visible}
