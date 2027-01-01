@@ -1,0 +1,168 @@
+/* ---------- ползунки: дорожка 4, круглая ручка 20 ---------- */
+/* Ручка на краю чуть шире дорожки: слой ручки сужен, поэтому обрезать его не нужно. */
+.jelly{--t:4px;height:32px;overflow:visible}
+.jelly .j-track{top:calc(50% - var(--t)/2);height:var(--t);border-radius:99px;background:var(--a-f1);overflow:hidden;transition:height .2s var(--a-ease),top .2s var(--a-ease)}
+.jelly .j-fill{border-radius:0;background:var(--a-acc);opacity:1}
+.jelly .j-goo{top:calc(50% - 80px);left:-8px;right:-8px;height:92px;filter:none;opacity:1;clip-path:none;transition:none}
+.jelly :is(.j-drop,.j-label){display:none}
+.jelly .j-thumb{width:20px;height:20px;margin:1px 0 0 -23px;border-radius:50%;background:var(--a-knob);box-shadow:0 0 0 1px rgb(0 0 6 / .1),0 2px 4px rgb(0 0 6 / .2);transition:opacity .2s}
+.agenda .event .summary b{font-size:22px;--w:300}
+.jelly:focus-visible{outline:2px solid color-mix(in srgb,var(--a-acc) 60%,transparent);outline-offset:0;border-radius:99px}
+/* Обычный ползунок: залитая часть — рамка-картинка слева от ручки. */
+input[type=range]:not(.kelvin-range){-webkit-appearance:none;appearance:none;height:32px;min-height:0;padding:0;border:0;margin-block:0;overflow:hidden;border-radius:9px;background:linear-gradient(var(--a-f1) 0 0) 50%/100% 4px no-repeat;--fill:linear-gradient(transparent 8px,var(--a-acc) 0 12px,transparent 0) 0 0 0 1/0 0 0 100vw/0 0 0 100vw}
+input[type=range]:not(.kelvin-range)::-webkit-slider-runnable-track{height:20px;background:none}
+input[type=range]:not(.kelvin-range)::-webkit-slider-thumb{-webkit-appearance:none;box-sizing:border-box;width:20px;height:20px;margin:0;border:0 solid;border-radius:50%;background:var(--a-knob);border-image:var(--fill);box-shadow:inset 0 0 0 .5px rgb(0 0 0 / .1),0 1px 4px rgb(0 0 0 / .2)}
+input[type=range]:not(.kelvin-range)::-moz-range-track{height:20px;background:none}
+input[type=range]:not(.kelvin-range)::-moz-range-thumb{box-sizing:border-box;width:20px;height:20px;border:0 solid;border-radius:50%;background:var(--a-knob);border-image:var(--fill)}
+input[type=range]:disabled{opacity:.4}
+.cbtn .ic{width:18px;height:18px}
+.cbtn.on{background:var(--a-f3);color:var(--a-acct)}
+:is(.music-panel .np:not([data-state=idle],[data-state=loading]) .controls,#plh [class*="_controls_"]){display:flex;align-items:center;justify-content:center;gap:10px;width:auto;margin:0;padding:0}
+/* Без «повтора» справа пусто: держим главную кнопку по центру. */
+#plh:not([data-state=idle],[data-state=loading]) [class*="_controls_"]:not(:has(#pl-repeat))::after{content:"";width:36px}
+/* Ширина идёт за высотой: в низких виджетах панель ужимает кнопки сама. */
+:is(.music-panel .np .controls,#plh [class*="_controls_"]) .cbtn{flex:none;width:auto;min-width:0;aspect-ratio:1;height:36px;margin:0;border-radius:50%;color:var(--a-t2)}
+:is(.music-panel .np .controls,#plh [class*="_controls_"]) .cbtn .ic{width:44%;height:44%}
+:is(#np-prev,#np-next,#pl-prev,#pl-next):not(#m){height:40px;color:var(--a-t1)}
+:is(#np-prev,#np-next,#pl-prev,#pl-next):not(#m) .ic{width:46%;height:46%}
+:is(#np-toggle,#pl-toggle):not(#m){width:auto;height:44px;background:var(--a-f3);color:var(--a-t1);box-shadow:none;opacity:1;filter:none;aspect-ratio:1.8;border-radius:99px}
+:is(#np-toggle,#pl-toggle):not(#m) .ic{width:20px;height:20px}
+:is(#np-toggle,#pl-toggle,#np-prev,#np-next,#pl-prev,#pl-next):not(#m):hover{background:var(--a-f1);color:var(--a-t1)}
+:is(#np-toggle,#pl-toggle,#np-prev,#np-next,#pl-prev,#pl-next):not(#m):active{background:var(--a-f2);transform:none}
+/* ---------- плеер на главной ---------- */
+.music-panel .np .cover{border:0;border-radius:9px;background:var(--a-f3);box-shadow:none}
+.music-panel .np .cover .ic{color:var(--a-t2)}
+.custom-grid .music-panel .np .cover{border-radius:12px!important}
+.np:not([data-cover=full]) .artwork,#plh .artwork{display:none}
+.music-panel .np:not([data-cover=full]){--fg:var(--a-t1);--fg2:var(--a-t2);--fg3:var(--a-t2);--ink2:var(--a-t1);color:var(--a-t1)}
+.music-panel .np:not([data-cover=full]) :is(.np-artist,.progress,.meter,.open-player){color:var(--a-t2)}
+.dashboard .music-panel .np{padding:16px 18px;gap:8px}
+.dashboard:not(.custom-grid) .music-panel .mu-top{gap:0 14px;margin:0}
+.dashboard:not(.custom-grid) .music-panel .cover{width:58px}
+.dashboard:not(.custom-grid) .music-panel .np .np-title{font-size:16px;line-height:22px;--w:700}
+.dashboard:not(.custom-grid) .music-panel .np .np-artist{margin:0;font-size:14px;line-height:20px}
+.music-panel .open-player{gap:4px;height:32px;border-radius:9px}
+.music-panel .open-player > .ic{width:15px;height:15px}
+.music-panel .np :is(.np-eq,.np-eq i){background:none}
+.music-panel .np .np-eq i,.nav-eq i{width:3px;border-radius:99px;background:var(--a-acct)}
+.music-panel .np .progress{grid-template-columns:auto minmax(0,1fr) auto;gap:10px;margin:0;font:500 11px/14px var(--sans)}
+.music-panel .np .progress :is(#np-cur,#np-dur){min-width:26px}
+.music-panel .np .progress #np-dur:empty{display:none}
+/* Громкость: значок динамика вместо «0%». */
+.music-panel .np .inline-volume .meter{grid-template-columns:26px minmax(0,1fr) auto;gap:10px}
+.music-panel .np .inline-volume .meter > span{width:20px;height:20px;overflow:hidden;font-size:0;background:var(--a-t2);-webkit-mask:var(--a-vol) center/20px no-repeat;mask:var(--a-vol) center/20px no-repeat}
+.music-panel .np .inline-volume output{min-width:26px;font-size:11px;--w:400}
+/* Обложка во весь плеер: всё белое поверх фото. */
+.np[data-cover=full]:has(img.ok){--a-t1:#fff;--a-t2:rgb(255 255 255 / .8);--a-f1:rgb(255 255 255 / .3);--a-f3:rgb(255 255 255 / .18);--a-acct:#fff}
+/* Строка поиска, когда ничего не играет. */
+.music-panel .np .np-form{gap:8px;margin:0}
+.music-panel .np .np-form input{height:36px;border-radius:9px;padding:0 12px}
+.music-panel .np .np-form .cbtn.big{width:36px;height:36px;margin:0;border-radius:50%;background:var(--a-btn);color:#fff;box-shadow:none}
+.music-panel .np .np-form .cbtn.big .ic{width:18px;height:18px}
+:is(.np-quick-play,.np-quick-open){height:36px;border:0;border-radius:9px;background:var(--a-f3);box-shadow:none;color:var(--a-t1);font-size:14px;--w:700}
+.np-quick-play{color:var(--a-acct);--w:700}
+:is(.np-quick-play,.np-quick-open):hover{border:0;background:var(--a-f1)}
+@container (max-width:310px) {
+  .music-panel .np .controls{gap:2px}
+  .music-panel .np .controls .cbtn{height:34px}
+  :is(#np-prev,#np-next):not(#m){height:36px}
+  #np-toggle:not(#m){height:40px}
+}
+@media (min-width:861px) and (max-height:800px) {
+  .dashboard .music-panel .np{padding:12px 16px;gap:4px}
+  :is(#np-prev,#np-next):not(#m){height:36px}
+  #np-toggle:not(#m){height:40px}
+  .music-panel :is(.progress,#np-vol) .jelly{height:26px}
+}
+/* Низкий виджет: панель сама ставит кнопкам 36. */
+@container hw (min-height:150px) and (max-height:235px) {
+  .music-panel .np:not(#m){padding:12px 16px!important;gap:2px!important}
+  .music-panel .np .cover:not(#m){width:44px!important;height:44px;border-radius:10px!important}
+  .music-panel .np :is(.progress,#np-vol) .jelly:not(#m){height:26px}
+  .music-panel .np .np-title:not(#m){font-size:15px!important;line-height:20px}
+  .music-panel .np .np-artist:not(#m){font-size:12px!important;line-height:16px}
+}
+/* ---------- страница «Плеер» ---------- */
+#plh{border:0;border-radius:12px;background:var(--a-card);box-shadow:var(--a-csh);color:var(--a-t1)}
+#plh [class*="_cover_"]{border:0;border-radius:9px;background:var(--a-f3);box-shadow:none}
+#plh [class*="_cover_"] .ic{color:var(--a-t2)}
+#plh [class*="_kicker_"]{color:var(--a-t2);font-size:12px;line-height:16px;text-transform:none;--w:400}
+#plh [class*="_title_"]{color:var(--a-t1);font-size:20px;line-height:25px;--w:800}
+#plh [class*="_artist_"]{color:var(--a-t2);font-size:15px;line-height:20px}
+#plh [class*="_seek_"]{grid-template-columns:auto minmax(0,1fr) auto;gap:10px;margin:0;color:var(--a-t2);font:500 11px/14px var(--sans)}
+#plh [class*="_seek_"] > :is(:first-child,:last-child){min-width:26px}
+#plh [class*="_volume_"]{grid-template-columns:20px minmax(0,1fr) auto;gap:10px;color:var(--a-t2)}
+#plh [class*="_volume_"] .ic{width:19px;height:19px}
+#plh [class*="_volume_"] .vol-big{min-width:28px;color:var(--a-t2);font-size:11px;--w:400}
+#plh [class*="_actions_"]{gap:6px}
+#plh [class*="_actions_"] .cbtn{width:34px;height:34px;border:0;border-radius:50%;background:var(--a-f3);color:var(--a-t1);box-shadow:none}
+@media (min-width:861px) {
+  #plh{padding:16px 24px;gap:2px 28px}
+  #plh:not([data-state=idle],[data-state=loading]) [class*="_top_"]{grid-template-columns:76px minmax(0,1fr);gap:16px}
+}
+@media (min-width:861px) and (max-width:1300px) {
+  #plh{column-gap:20px}
+  #plh:not([data-state=idle],[data-state=loading]) [class*="_top_"]{grid-template-columns:62px minmax(0,1fr);gap:12px}
+}
+@media (max-width:860px) {
+  .dashboard:not(.custom-grid) .music-panel .np .np-title{font-size:18px;line-height:23px}
+  #plh{padding:18px;gap:14px;border-radius:12px}
+  #plh [class*="_top_"]{grid-template-columns:68px minmax(0,1fr);gap:14px}
+  #plh [class*="_title_"]{font-size:22px;line-height:28px}
+  #plh [class*="_artist_"]{font-size:17px;line-height:22px}
+  #plh:not([data-state=idle],[data-state=loading]) :is([class*="_bottom_"],[class*="_bar_"]){display:flex;flex-direction:column;align-items:stretch;gap:10px}
+  :is(#pl-prev,#pl-next):not(#m){height:48px}
+  #pl-toggle:not(#m){height:54px}
+  #plh [class*="_controls_"]{order:0;gap:16px}
+  #plh:is([data-state=idle],[data-state=loading]) [class*="_bottom_"]{display:flex;align-items:center;gap:16px}
+  #plh:is([data-state=idle],[data-state=loading]) [class*="_volume_"]{flex:1;order:0;padding:0}
+  #plh:is([data-state=idle],[data-state=loading]) [class*="_controls_"]{order:1}
+  #plh:not([data-state=idle],[data-state=loading]) [class*="_volume_"]{order:1;padding:0}
+  #plh [class*="_actions_"]{order:2;margin:0}
+  #plh [class*="_actions_"] .cbtn{width:auto;height:36px;padding:0 16px;gap:8px;border-radius:9px;font:500 15px/20px var(--sans)}
+  #plh [class*="_actions_"] .cbtn .ic{width:18px;height:18px}
+}
+/* ---------- страница «Плеер»: источники и очередь ---------- */
+.dj-tree,.dj-detail,.dj-qbar{border:0;border-radius:12px;background:var(--a-card);box-shadow:var(--a-csh)}
+.dj-tree{padding:6px}
+:is(.dj-filter,.dj-detail [class*="ield_"]){height:34px;padding:0 10px;gap:8px;border:0;border-radius:9px;background:var(--a-f3);color:var(--a-t2)}
+:is(.dj-filter,.dj-detail [class*="ield_"]):focus-within{box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--a-acc) 60%,transparent)}
+:is(.dj-filter,.dj-detail [class*="ield_"]) .ic{width:15px;height:15px}
+.dj-filter{margin:0 0 6px}
+/* Поле со значком внутри — одно целое: фон и фокус у рамки, у самого поля их нет. */
+.dj-detail [class*="ield_"] input:not(#m){height:100%;min-height:0;padding:0;border:0;border-radius:0;background:none;box-shadow:none}
+.dj-filter input,.dj-detail [class*="ield_"] input:not(#m){font-size:14px;background:none}
+[class*="_suggestList_"]{top:calc(100% + 6px)}
+[class*="_suggestItem_"]:hover .ic,[class*="_suggestActive_"] .ic{color:inherit}
+[class*="_toggleChip_"][class*="_sort_"]:not([class*="_musicSort_"]){width:32px;padding:0}
+.dj-lbl{padding:14px 12px 4px;color:var(--a-t2);font-size:12px;line-height:16px;text-transform:none;--w:700}
+.dj-item{width:auto;min-height:36px;margin:0 0 2px;padding:0 10px;gap:10px;border-radius:9px;color:var(--a-t1);font-size:14px;--w:400}
+.dj-item .dj-ico{opacity:1;color:inherit}
+.dj-item .dj-ico .ic{width:16px;height:16px}
+.dj-item:hover{background:var(--a-hov);color:var(--a-t1)}
+.dj-item.on,.dj-item.on:hover{background:var(--a-f3);color:var(--a-t1)}
+.dj-item small,.dj-item.on small{color:var(--a-t2)}
+/* Панель режет список по краю: даём место кольцу выбора и теням. Названия важнее исполнителя и сервиса — первыми сокращаются они. */
+.dj-detail .dj-pane:not(#player-queue){margin:-6px -12px;padding:6px 12px}
+.dj-item small{flex-shrink:99999;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dj-name{flex:1 1 auto}
+.dj-qchip span{flex-shrink:99999}
+/* Длинный список уходит под мягкий переход, а не обрывается посреди строки. */
+:is(.dj-tree,.dj-pane:not(#player-queue,:has(.wave-stage)))::after{content:"";display:block;flex:none;position:sticky;z-index:1;bottom:-6px;height:28px;background:linear-gradient(transparent,var(--a-card) 80%);pointer-events:none}
+.dj-find-btn{background:none}
+.dj-qopen{height:30px;border-radius:9px}
+.sources{gap:2px;padding:3px;border:0;border-radius:9px;background:var(--a-f3)}
+.sources button{min-height:28px;padding:0 12px;border:0;border-radius:6px;background:none;color:var(--a-t1);font-size:14px;--w:700}
+.sources button[aria-pressed=true]{background:var(--a-seg);color:var(--a-t1);box-shadow:0 1px 3px 1px rgb(0 0 6 / .07),0 2px 6px 2px rgb(0 0 6 / .03);--w:700}
+#player-queue [class*="_row_"]{border-radius:9px}
+#player-queue [class*="_row_"][class*="_current_"]{background:var(--a-f3);color:var(--a-acct)}
+#player-queue [class*="_image_"]{border-radius:6px;background:var(--a-f3)}
+/* На узком экране в полосе «Далее» — один трек, зато с названием. */
+@media (max-width:640px) {
+  .dj-qchip ~ .dj-qchip{display:none}
+}
+@media (min-width:861px) {
+  .dj-detail .dj-pane:not(#player-queue){height:calc(100% + 12px)}
+}
+.sources{width:fit-content;max-width:100%}
+.sources button:focus-visible{outline-offset:-2px}

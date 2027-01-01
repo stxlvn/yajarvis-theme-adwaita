@@ -1,0 +1,52 @@
+{
+  "id": "adwaita-dark",
+  "name": "Adwaita, тёмная",
+  "author": "stxlvn",
+  "scheme": "dark",
+  "vars": {
+    "--bg0": "#222226",
+    "--bg": "#222226",
+    "--card": "#343437",
+    "--side-bg": "#2e2e32",
+    "--chat-bg": "#343437",
+    "--soft": "#343437",
+    "--raise": "#3a3a3e",
+    "--raise2": "#4a4a4e",
+    "--fg": "#ffffff",
+    "--fg2": "#bbbbbe",
+    "--fg3": "#bbbbbe",
+    "--ink2": "#ffffff",
+    "--line": "#434347",
+    "--line2": "#434347",
+    "--line3": "#8a8a8f",
+    "--soft-line": "#434347",
+    "--acc": "#3584e4",
+    "--on-acc": "#ffffff",
+    "--acc-ink": "#81d0ff",
+    "--acc-soft": "#1e3a5c",
+    "--ok": "#78e9ab",
+    "--ok-soft": "#2f4a3f",
+    "--warn": "#ffc252",
+    "--bad": "#ff938c",
+    "--bad-soft": "#4b3134",
+    "--bg-glow": "rgb(0 0 0 / 0)",
+    "--radius": "12px"
+  },
+  "backdrop_blur": 0,
+  "bg_opacity": 0.28,
+  "font": "Adwaita Sans",
+  "screenshots": [
+    "https://raw.githubusercontent.com/stxlvn/yajarvis-theme-adwaita/main/screenshots/dark-home.png",
+    "https://raw.githubusercontent.com/stxlvn/yajarvis-theme-adwaita/main/screenshots/dark-player.png",
+    "https://raw.githubusercontent.com/stxlvn/yajarvis-theme-adwaita/main/screenshots/dark-settings.png",
+    "https://raw.githubusercontent.com/stxlvn/yajarvis-theme-adwaita/main/screenshots/dark-voices.png",
+    "https://raw.githubusercontent.com/stxlvn/yajarvis-theme-adwaita/main/screenshots/dark-phone.png"
+  ],
+  "style": {
+    "controls_radius": 9,
+    "border": 0,
+    "shadow": "none",
+    "buttons": "flat",
+    "background": "plain"
+  }
+}

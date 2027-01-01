@@ -1,0 +1,19 @@
+Adwaita для панели YaJarvis
+Copyright (c) 2027 stxlvn
+
+This product includes material from the projects below.
+
+- Icon Development Kit (https://gitlab.gnome.org/Teams/Design/icon-development-kit), GNOME Design Team
+  Dedicated to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/).
+  Used: most of the icons in src/icons.json. Changes: only the icons used by the panel are included, the colour is taken
+  from the text. Icons marked with "@" in src/icons-map.json are drawn for this theme.
+
+- Adwaita Sans (https://gitlab.gnome.org/GNOME/adwaita-fonts), based on Inter
+  Licensed under the SIL Open Font License, Version 1.1, see src/adwaita-sans-OFL.txt.
+  Used: src/adwaita-sans.woff2. Changes: only Latin and Cyrillic characters, weights from 300 to 800, converted to WOFF2.
+
+Sizes and colours follow the GNOME Human Interface Guidelines (https://developer.gnome.org/hig/) and libadwaita
+(https://gitlab.gnome.org/GNOME/libadwaita). No files of libadwaita are included.
+
+GNOME is a trademark of the GNOME Foundation. This project is independent and is not affiliated with or endorsed by the
+GNOME Foundation or Yandex.
