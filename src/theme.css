@@ -320,7 +320,7 @@ progress.bar::-webkit-progress-value{border-radius:99px;background:var(--a-acc)}
 /* ---------- заголовок страницы — строка окна: по центру, жирный, обычного размера ---------- */
 .ph:not(.who,.overview-heading){margin:0}
 .ph:not(.who,.overview-heading,.ph-row):not(:has(.head)){display:contents}
-.ph:not(.who,.overview-heading) h1{position:sticky;z-index:2;top:0;height:46px;margin:0 0 6px;padding:0 44px;overflow:hidden;background:var(--a-base);font-size:15px;line-height:46px;text-align:center;text-overflow:ellipsis;white-space:nowrap;--w:700}
+.ph:not(.who,.overview-heading) h1{flex:none;position:sticky;z-index:2;top:0;height:46px;margin:0 0 6px;padding:0 44px;overflow:hidden;background:var(--a-base);font-size:15px;line-height:46px;text-align:center;text-overflow:ellipsis;white-space:nowrap;--w:700}
 .ph:not(.who,.overview-heading) .sub{margin:0 0 16px;font-size:13px;line-height:18px}
 .ph .head h1{flex:1}
 .ph.ph-row:not(.overview-heading){display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 16px;align-items:center;margin-bottom:12px}
